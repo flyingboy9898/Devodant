@@ -159,7 +159,7 @@ class TTSStreamer(QObject):
                     try:
                         await self._ws.send(json.dumps({
                             "text": text_to_send,
-                            "speaker": SPEAKER,
+                            "speaker": SPEAKER.value,
                             #"instruct": "Soft voice, steady tone"
                         }))
                         print(f"[TTSStreamer] ✅ Text segment sent")
