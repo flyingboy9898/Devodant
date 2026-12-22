@@ -1,0 +1,12 @@
+# ~/.config/systemd/user/remind_me.service
+[Unit]
+Description=Persistent Reminder Service
+
+[Service]
+Type=simple
+ExecStart=/home/<user>/chroma-env/bin/python3 /home/<user>/chroma-env/chroma/reminders/reminders-persistent.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

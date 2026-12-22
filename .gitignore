@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+client_env/
+chroma-env/
+conda-env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (包含 IP 路径等敏感信息)
+client/config.ini
+~/auto_servers_setup.py
+~/start_services.sh
+~/stop_services.sh
+
+# Large Files (模型通常较大，建议排除，或在 README 中提供下载链接)
+*.gguf
+*.safetensors
+*.bin
+
+# Local Database
+client/book.db
+~/chroma-env/chroma/data/kb.db
+~/chroma-env/chroma/reminders/reminders.db
