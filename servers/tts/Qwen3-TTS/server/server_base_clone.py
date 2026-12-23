@@ -31,11 +31,7 @@ TTS_MODEL_PATH = "/home/<user>/model/Qwen3-TTS-12Hz-1.7B/Qwen3-TTS-12Hz-1.7B-Bas
 TTS_FILES_DIR = Path("tts_files")
 TTS_FILES_DIR.mkdir(exist_ok=True)
 # === 🔒 Critical!!! Hardcoded allowed client UUID list (security whitelist) ===
-ALLOWED_UUIDS = [
-    "client-12345678-dead-beef-cafe-babef00d1234",  # Device1
-    "client-11111111-aaaa-bbbb-cccc-ddddeeeeffff",  # Device2
-    "client-22222222-aaaa-bbbb-cccc-ddddeeeeffff",  # Device3
-]
+ALLOWED_UUIDS = []
 
 
 class ClientContext:
